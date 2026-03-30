@@ -1,4 +1,4 @@
-# pocketcache
+# Pocketcache
 
 A fast, lightweight in-memory cache server written in Go — with a Node.js client that can spawn and talk to it directly from your JavaScript/TypeScript project.
 

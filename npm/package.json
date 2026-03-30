@@ -1,6 +1,6 @@
 {
   "name": "pocketcache",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Node.js client and server wrapper for pocketcache",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
